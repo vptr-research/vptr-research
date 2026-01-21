@@ -1,16 +1,16 @@
-## Hi there 👋
+## About
 
-<!--
-**vptr-research/vptr-research** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This profile documents my long-term progression in low-level systems
+and offensive security research.
 
-Here are some ideas to get you started:
+I am following a self-designed curriculum focused on:
+- C / C++
+- Operating systems internals
+- Memory management
+- Concurrency
+- Browser security (long-term goal)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+All repositories here reflect real study, experiments, failures,
+and technical notes written during the process.
+
+There is no shortcut in this field — only consistency.
